@@ -10,8 +10,7 @@ sudo apt-get install emacs
 sudo apt-get install git
 ```
 
-- mounting EFS 
-Probably don't need this after all
+- [Increase the filesystem size.](https://docs.aws.amazon.com/AWSEC2/latest/UserGuide/ebs-modify-volume.html?icmpid=docs_ec2_console)
 
 - anaconda
 ```
