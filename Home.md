@@ -1,5 +1,5 @@
-No matter how many times I set up a new EC2 instance it is inevitably a waste of time riddled with rediscovery.
-Thus the collection of crap for now.
+No matter how many times I set up a new EC2 instance I remember how much I forgot about last time.
+Thus the growing collection.
 
 - emacs
 ```
@@ -18,6 +18,13 @@ wget https://repo.anaconda.com/archive/Anaconda3-5.3.0-Linux-x86_64.sh
 bash Anaconda3-5.3.0-Linux-x86_64.sh 
 export PATH="/home/ubuntu/anaconda3/bin:$PATH"
 ```
+- visualization data packages
+```
+sudo apt update
+sudo apt install libgl1-mesa-glx
+
+conda install msgpack-python sqlAlchemy tensorflow keras theano scikit-learn numpy scipy matplotlib pandas holoviews geoviews bokeh datashader param
+
 - jupyter
 
 Add the following to the beginning of `~/.jupyter/jupyter_notebook_config.py`
