@@ -18,6 +18,14 @@ wget https://repo.anaconda.com/archive/Anaconda3-5.3.0-Linux-x86_64.sh
 bash Anaconda3-5.3.0-Linux-x86_64.sh 
 export PATH="/home/ubuntu/anaconda3/bin:$PATH"
 ```
+- add swap
+```
+sudo /bin/dd if=/dev/zero of=/var/swap.1 bs=1M count=1024
+sudo /sbin/mkswap /var/swap.1
+sudo chmod 600 /var/swap.1
+sudo /sbin/swapon /var/swap.1
+```
+
 - visualization data packages
 ```
 sudo apt update
