@@ -24,6 +24,7 @@ sudo apt update
 sudo apt install libgl1-mesa-glx
 
 conda install msgpack-python sqlAlchemy tensorflow keras theano scikit-learn numpy scipy matplotlib pandas holoviews geoviews bokeh datashader param
+```
 
 - jupyter
 
