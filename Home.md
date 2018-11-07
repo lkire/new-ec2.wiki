@@ -3,6 +3,7 @@ Thus the growing collection.
 
 - emacs
 ```
+sudo apt-get update
 sudo apt-get install emacs
 ```
 - git
@@ -24,6 +25,10 @@ sudo /bin/dd if=/dev/zero of=/var/swap.1 bs=1M count=2048
 sudo /sbin/mkswap /var/swap.1
 sudo chmod 600 /var/swap.1
 sudo /sbin/swapon /var/swap.1
+```
+- pip
+```
+pip install --upgrade pip
 ```
 
 - visualization data packages
