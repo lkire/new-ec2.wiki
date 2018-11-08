@@ -55,4 +55,7 @@ c.NotebookApp.open_browser = False  #notebook does not open browser by default
 c.NotebookApp.password = u'sha1:73f34661f767:d61cfc728aaccb846e71a8bf0fb258852ca07288'	
 c.NotebookApp.port = 8888
 ```
-- java
+- docker
+```
+sudo apt-get install docker
+```
