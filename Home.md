@@ -59,3 +59,9 @@ c.NotebookApp.port = 8888
 ```
 sudo apt-get install docker
 ```
+- sublime
+```
+on-server# sudo curl -o /usr/local/bin/rmate https://raw.githubusercontent.com/aurora/rmate/master/rmate
+on-server# sudo chmod +x /usr/local/bin/rmate
+on-server# sudo mv /usr/local/bin/rmate /usr/local/bin/rsubl
+```
